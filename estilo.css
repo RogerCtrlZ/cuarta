@@ -1,0 +1,83 @@
+body{background-color:chocolate;}
+body{color:black;}
+
+header{
+    width: 100%;
+    height: auto;
+    background-color:aliceblue;
+    color:black;
+    height: 20%;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content:baseline;
+    align-items: center;
+    text-align: center;
+    border-radius: 15px;
+    margin: 20px;
+    font-family: 700;
+    
+}
+
+nav{
+    width: 100%;
+    height: auto;
+    background-color:blue;
+    color:black;
+    height: 20%;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content:baseline;
+    align-items:center;
+    text-align:center;
+    border-radius: 15px;
+    margin: 50px;
+    font-weight:700 ;
+}
+
+footer{
+    width: 100%;
+    height: fit-content;
+    background-color:grey;
+    color:black;
+    height: 20%;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom: 20px;
+    text-align:center;
+    border-radius: 15px;
+    margin: 50px;
+    font-weight:700 ;
+}
+
+section{
+    width: 95%;
+    height: 46%;
+    background-color:brown;
+    color:black;
+    height: 20%;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-radius: 15px;
+    margin: 50px;
+    font-weight:700 ;
+}
+
+aside{
+    width: 100%;
+    height: auto;
+    background-color:aliceblue;
+    color:black;
+    height: 20%;
+    margin-bottom: 20px;
+    display:inline-block;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-radius: 15px;
+    margin: 50px;
+    font-weight:700 ;
+}
